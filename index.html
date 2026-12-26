@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Xander Hardin portfolio</title>
+<meta name="description" content="Xander Hardin, mechanical engineering student at Georgia Tech. Pen plotter, solar car test stand and competition robot projects.">
+<meta property="og:title" content="Xander Hardin portfolio">
+<meta property="og:description" content="Mechanical engineering projects: pen plotter, solar car test stand and competition robot.">
+<link rel="icon" href="dial.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=VT323&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171312);--ink:light-dark(#1d1715,#f3ece6);--mut:light-dark(#5d524d,#b8aaa3);--red:#c3261d;--tint:light-dark(#f7ded9,#3a1713)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,ul{margin:0}h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(32px,4.6vw,46px)}h3{font-size:20px;line-height:1.25}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.red{background:var(--red);color:#fff}.tint{background:var(--tint)}
+.hero{padding-block:clamp(28px,4vw,56px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero p{max-width:46ch;margin-top:18px;font-size:19px}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px}.hero nav a{padding:10px 0;font-weight:600}
+.knob{border:0;background:none;padding:0;display:block;width:112%;cursor:pointer;color:#fff}.knob img{width:100%;display:block;transition:transform .15s}.knob:active img{transform:scale(.985)}
+.lcd{background:#2438d6;color:#eef1ff;font:clamp(26px,4vw,40px)/1.1 VT323,monospace;padding:12px 16px;border:10px solid #221c1a;border-radius:8px;width:min(100%,400px);white-space:pre;margin-bottom:14px}
+.cap,figcaption{font-size:14px;line-height:1.4;color:var(--mut)}.hero .cap{color:#fff;margin-top:8px;font-size:14px}
+figcaption{margin-top:8px}figure img,video{display:block;width:100%;height:auto;border-radius:6px}
+.cad img{background:#fff;padding:14px;object-fit:contain}.clear img{padding:0;background:none}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.head .cap{margin-top:12px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px;align-items:end}
+.did{padding-left:20px;display:grid;gap:14px}.nums{display:flex;flex-wrap:wrap;gap:20px 44px;margin-top:28px}
+.nums b{display:block;font-size:clamp(34px,4.5vw,50px);line-height:1;color:light-dark(#c3261d,#ff7a6c)}.nums span{font-size:15px}
+.red .links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px;font-size:19px;font-weight:600}.red .links a{padding:8px 0}
+@media(max-width:760px){.hero .in,.head,.two{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.knob{width:88%;margin:auto}}
+@media(max-width:460px){.three{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="band red hero"><div class="in">
+<div><h1>Xander Hardin builds machines and the parts that make them work</h1>
+<p>I'm a mechanical engineering student at Georgia Tech, graduating in May 2027. I like short build cycles, shop work and rapid prototyping.</p>
+<nav aria-label="Projects"><a href="#plotter">Pen plotter</a><a href="#solar">Solar car</a><a href="#robot">Competition robot</a><a href="#contact">Contact</a></nav></div>
+<div><div class="lcd" id="lcd" role="status">&gt; Shapes
+  Maze game</div>
+<button class="knob" id="knob" type="button" aria-label="Turn the knob to scroll the menu"><img src="dial.png" alt="CAD render of a ribbed 4 inch control knob"></button>
+<p class="cap">I designed this 4 in knob for the pen plotter below. Press it to scroll through the plotter's menu.</p></div>
+</div></header>
+
+<main>
+<section class="band" id="plotter"><div class="in">
+<div class="head"><div><h2>Perm-A-Sketch pen plotter</h2><p class="cap">ME 4405 Mechatronics team project, fall 2026. SOLIDWORKS, 3D printing, embedded C, STM32 Nucleo-L476RG.</p></div>
+<p>Two knobs drive a stepper-powered pen in X and Y, like an Etch A Sketch that uses real ink. I designed the interface: the knobs you turn, the screen you read, and the menu behind them.</p></div>
+<div class="two">
+<figure><video src="plotter.mp4" poster="plotter-poster.jpg" controls muted loop playsinline preload="metadata" width="640" height="1014" aria-label="Overhead video of two hands turning the knobs while the pen moves across the paper"></video><figcaption>The finished machine. Each knob drives one axis. No sound.</figcaption></figure>
+<div><ul class="did">
+<li>Designed the knobs, LCD holder and LCD cover in SOLIDWORKS and 3D printed them.</li>
+<li>Printed test fits for the knob at 0.10, 0.15, 0.20 and 0.25 mm to find the right clearance on the encoder shaft.</li>
+<li>Designed a knob-driven menu with 7 shapes and 3 games.</li>
+<li>Built the interface firmware in C with AI-assisted programming, then tested it on the finished machine.</li>
+</ul>
+<figure style="margin-top:32px"><img src="maze.jpg" alt="A maze drawn in green pen, labeled Start and End and signed Perm-A-Sketch"><figcaption>The maze game. The machine draws and signs the maze, then you solve it with the knobs.</figcaption></figure></div></div>
+<div class="two" style="margin-top:48px">
+<figure class="clear"><img src="holder.png" alt="CAD render of the LCD holder with four posts"><figcaption>LCD holder, 106 × 43 mm. Four posts carry the display.</figcaption></figure>
+<figure class="clear"><img src="cover.png" alt="CAD render of the rectangular LCD cover"><figcaption>LCD cover, 91 × 45 mm.</figcaption></figure></div>
+<div class="two" style="margin-top:48px">
+<div><h3>Why the screen never slows the pen</h3><p style="margin-top:10px">Redrawing the 16×2 display takes 136 I2C bytes, or about 12 ms at 100 kHz. Waiting on that would stall the main loop at every update. The firmware loads the whole screen into a buffer instead, and interrupts send it one byte at a time while the loop keeps running.</p>
+</div><div><h3>Who did what</h3><p style="margin-top:10px">Truman wrote the knob-reading code. Matthew wrote the motion, homing and travel-limit code. I helped assemble the frame.</p></div></div>
+</div></section>
+
+<section class="band tint" id="solar"><div class="in">
+<div class="head"><div><h2>Solar car test stand</h2><p class="cap">Georgia Tech Solar Racing, suspension engineer, August 2022 to May 2023. SOLIDWORKS, MATLAB.</p></div>
+<p>The team needed a new dynamometer setup for drivetrain testing. I designed the stand that mounts to it and takes the torque.</p></div>
+<div class="two"><figure><video src="stand.mp4" poster="stand-poster.jpg" controls muted loop playsinline preload="metadata" width="600" height="1066" aria-label="Video moving around the finished aluminum test stand"></video><figcaption>The finished stand. No sound.</figcaption></figure>
+<div><ul class="did"><li>Designed the frame around 1 in T-slotted aluminum, with ¼ in 6061 plates for the base and mount.</li>
+<li>Worked out bolt shear, plate bending and screw pullout by hand and in MATLAB.</li>
+<li>Wrote the manufacturing and assembly instructions, including the bill of materials and which parts to machine in-house.</li></ul>
+<figure class="cad" style="margin-top:28px"><img src="stand.png" alt="CAD assembly of the aluminum test stand"><figcaption>The same stand in SOLIDWORKS.</figcaption></figure><figure class="cad" style="margin-top:28px"><img src="plate.png" alt="Dimensioned drawing of the mounting plate"><figcaption>Mounting plate dimensions, in inches.</figcaption></figure></div></div>
+<div class="two" style="margin-top:64px"><div><h3>Front suspension upright</h3><p style="margin-top:10px">For the same car, I ran a stress analysis in MATLAB on the front upright, the part that joins the wheel to the double wishbone. It covered turning, braking and bump loads, and the upright met a safety factor of 2.</p></div>
+<figure class="cad"><img src="upright.png" alt="Side view of the upright with a force and distance marked"><figcaption>Load sketch for the upright.</figcaption></figure></div>
+</div></section>
+
+<section class="band" id="robot"><div class="in">
+<div class="head"><div><h2>Competition robot</h2><p class="cap">ME 2110 Creative Decisions and Design, four-person team, spring 2024. 3D printing, pneumatics, woodworking.</p></div>
+<p>Our robot used a pneumatic piston, motors and a cascading PVC lift. We finished in the top half of 62 teams in head-to-head matches.</p></div>
+<div class="two"><figure class="cad"><img src="lift-holder.png" alt="CAD render of an angled socket with screw tabs" style="max-height:560px"><figcaption>Lift holder, 140 × 138 × 196 mm. An angled socket with screw tabs.</figcaption></figure>
+<div><ul class="did"><li>Designed and 3D printed mounts for the piston, the motors and the lift.</li><li>Worked in sprints against a Gantt chart.</li><li>Produced 5 technical reports in IEEE format.</li></ul>
+<figure style="margin-top:28px"><img src="robot.jpg" alt="Wood-framed robot with drawer slides, seen from behind on a workbench" style="height:400px;object-fit:cover"><figcaption>The team's first prototype from behind, February 2024.</figcaption></figure></div></div>
+<div class="two" style="margin-top:40px"><figure class="cad"><img src="piston-mount.png" alt="CAD of an open box with slots and holes for a pneumatic piston" style="height:340px"><figcaption>Pneumatic piston mount.</figcaption></figure>
+<figure class="cad"><img src="solenoid-mount.png" alt="CAD of a split clamp on a flat base" style="height:340px"><figcaption>Solenoid mount, with a split clamp.</figcaption></figure></div>
+</div></section>
+</main>
+
+<footer class="band red" id="contact"><div class="in"><h2>Let's talk about what you're building</h2>
+<p style="margin-top:14px;max-width:62ch">I've also worked at Graphic Packaging International and Aerospace Evolved. That work is confidential, so it isn't shown here, but my resume covers what I did.</p>
+<div class="links"><a href="https://www.linkedin.com/in/xander-hardin-101908250">LinkedIn</a><a href="mailto:xhardin3@gatech.edu">xhardin3@gatech.edu</a></div></div></footer>
+<script>{const m=["Shapes","Maze game","Tic-tac-toe","Color by #","Limit box","Calibrate"],l=document.getElementById("lcd");let i=0;
+document.getElementById("knob").addEventListener("click",()=>{i=(i+1)%m.length;l.textContent="> "+m[i]+"\n  "+m[(i+1)%m.length]})}</script>
+</body></html>
