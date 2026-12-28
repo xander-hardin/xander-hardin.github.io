@@ -60,11 +60,31 @@ figcaption{margin-top:8px}figure img,video{display:block;width:100%;height:auto;
 </ul>
 <figure style="margin-top:32px"><img src="maze.jpg" alt="A maze drawn in green pen, labeled Start and End and signed Perm-A-Sketch"><figcaption>The maze game. The machine draws and signs the maze, then you solve it with the knobs.</figcaption></figure></div></div>
 <div class="two" style="margin-top:48px">
-<figure class="clear"><img src="holder.png" alt="CAD render of the LCD holder with four posts"><figcaption>LCD holder, 106 × 43 mm. Four posts carry the display.</figcaption></figure>
+<figure class="clear"><svg viewBox="-10 -34 620 455" role="img" aria-label="CAD render of the LCD holder. Two wide posts have holes for threaded inserts and two thin posts line up the display." style="display:block;width:100%;height:auto"><image href="holder.png" width="600" height="415"/><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M72 22L88 80M462 118L502 188M300 26H243M372 40V240"/></g><g fill="currentColor"><circle cx="89" cy="84" r="4.5"/><circle cx="504" cy="192" r="4.5"/><circle cx="240" cy="26" r="4.5"/><circle cx="372" cy="243" r="4.5"/></g><g fill="currentColor" font-size="23" font-weight="600"><text x="-8" y="10">Threaded insert</text><text x="395" y="108">Threaded insert</text><text x="306" y="32">Alignment posts</text></g></svg><figcaption>LCD holder, 106 × 43 mm. The two wide posts hold threaded inserts for the screws, and the two thin posts line the display up.</figcaption></figure>
 <figure class="clear"><img src="cover.png" alt="CAD render of the rectangular LCD cover"><figcaption>LCD cover, 91 × 45 mm.</figcaption></figure></div>
+<style>
+.mpanel{-webkit-tap-highlight-color:transparent;background:var(--red);color:#fff;border-radius:14px;padding:24px 22px 20px;max-width:560px;width:100%;margin:auto;user-select:none;-webkit-user-select:none}
+.mlcd{background:#2438d6;color:#eef1ff;font:clamp(27px,8vw,42px)/1.1 VT323,monospace;padding:10px 14px;border:9px solid #221c1a;border-radius:8px;white-space:pre;width:max-content;max-width:100%;margin:0 auto;overflow:hidden}
+.mlcd div{width:16ch;height:1.1em}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);gap:14px;align-items:center;margin-top:22px}
+.mk,.mbt{display:grid;justify-items:center;gap:8px;font-size:15px}
+.mknob{width:100%;max-width:180px;aspect-ratio:1;border-radius:50%;touch-action:none;cursor:grab}.mknob:active{cursor:grabbing}
+.mknob svg{display:block;width:100%;transform:rotate(var(--a,0deg))}
+#mbtn{width:64px;height:64px;border-radius:50%;border:6px solid #221c1a;background:#4a403c;cursor:pointer;touch-action:none;padding:0}
+#mbtn.down{background:#f4efe9;transform:scale(.94)}
+.mhint{min-height:3.1em;margin-top:16px;font-size:15px;text-align:center}
+</style>
+<div class="two" id="menu-demo" style="margin-top:48px">
+<div class="mpanel" id="mp" role="group" aria-label="Interactive menu demo">
+<div class="mlcd" id="mlcd" role="img"><div></div><div></div></div>
+<div class="mrow"><div class="mk"><div class="mknob" data-k="x" tabindex="0" role="slider" aria-label="X knob" aria-valuemin="0" aria-valuemax="127" aria-valuenow="0"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100.0 2.0L103.2 3.5L106.1 7.2L108.8 11.0L111.5 12.8L114.6 11.7L118.1 8.8L121.9 6.0L125.4 5.3L128.0 7.6L129.9 11.9L131.5 16.3L133.7 18.7L136.9 18.5L141.1 16.6L145.5 14.9L149.0 15.1L151.0 18.0L151.7 22.7L152.1 27.3L153.6 30.2L156.8 30.8L161.3 30.1L166.0 29.5L169.3 30.7L170.5 34.0L169.9 38.7L169.2 43.2L169.8 46.4L172.7 47.9L177.3 48.3L182.0 49.0L184.9 51.0L185.1 54.5L183.4 58.9L181.5 63.1L181.3 66.3L183.7 68.5L188.1 70.1L192.4 72.0L194.7 74.6L194.0 78.1L191.2 81.9L188.3 85.4L187.2 88.5L189.0 91.2L192.8 93.9L196.5 96.8L198.0 100.0L196.5 103.2L192.8 106.1L189.0 108.8L187.2 111.5L188.3 114.6L191.2 118.1L194.0 121.9L194.7 125.4L192.4 128.0L188.1 129.9L183.7 131.5L181.3 133.7L181.5 136.9L183.4 141.1L185.1 145.5L184.9 149.0L182.0 151.0L177.3 151.7L172.7 152.1L169.8 153.6L169.2 156.8L169.9 161.3L170.5 166.0L169.3 169.3L166.0 170.5L161.3 169.9L156.8 169.2L153.6 169.8L152.1 172.7L151.7 177.3L151.0 182.0L149.0 184.9L145.5 185.1L141.1 183.4L136.9 181.5L133.7 181.3L131.5 183.7L129.9 188.1L128.0 192.4L125.4 194.7L121.9 194.0L118.1 191.2L114.6 188.3L111.5 187.2L108.8 189.0L106.1 192.8L103.2 196.5L100.0 198.0L96.8 196.5L93.9 192.8L91.2 189.0L88.5 187.2L85.4 188.3L81.9 191.2L78.1 194.0L74.6 194.7L72.0 192.4L70.1 188.1L68.5 183.7L66.3 181.3L63.1 181.5L58.9 183.4L54.5 185.1L51.0 184.9L49.0 182.0L48.3 177.3L47.9 172.7L46.4 169.8L43.2 169.2L38.7 169.9L34.0 170.5L30.7 169.3L29.5 166.0L30.1 161.3L30.8 156.8L30.2 153.6L27.3 152.1L22.7 151.7L18.0 151.0L15.1 149.0L14.9 145.5L16.6 141.1L18.5 136.9L18.7 133.7L16.3 131.5L11.9 129.9L7.6 128.0L5.3 125.4L6.0 121.9L8.8 118.1L11.7 114.6L12.8 111.5L11.0 108.8L7.2 106.1L3.5 103.2L2.0 100.0L3.5 96.8L7.2 93.9L11.0 91.2L12.8 88.5L11.7 85.4L8.8 81.9L6.0 78.1L5.3 74.6L7.6 72.0L11.9 70.1L16.3 68.5L18.7 66.3L18.5 63.1L16.6 58.9L14.9 54.5L15.1 51.0L18.0 49.0L22.7 48.3L27.3 47.9L30.2 46.4L30.8 43.2L30.1 38.7L29.5 34.0L30.7 30.7L34.0 29.5L38.7 30.1L43.2 30.8L46.4 30.2L47.9 27.3L48.3 22.7L49.0 18.0L51.0 15.1L54.5 14.9L58.9 16.6L63.1 18.5L66.3 18.7L68.5 16.3L70.1 11.9L72.0 7.6L74.6 5.3L78.1 6.0L81.9 8.8L85.4 11.7L88.5 12.8L91.2 11.0L93.9 7.2L96.8 3.5Z" fill="#f4efe9"/><circle cx="100" cy="100" r="74" fill="#e4dcd4"/><rect x="96" y="16" width="8" height="38" rx="4" fill="#c3261d"/></svg></div><b>X</b></div><div class="mbt"><button type="button" id="mbtn" aria-label="Enter: press to select, hold to go back"></button><b>Enter</b></div><div class="mk"><div class="mknob" data-k="y" tabindex="0" role="slider" aria-label="Y knob" aria-valuemin="0" aria-valuemax="127" aria-valuenow="0"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100.0 2.0L103.2 3.5L106.1 7.2L108.8 11.0L111.5 12.8L114.6 11.7L118.1 8.8L121.9 6.0L125.4 5.3L128.0 7.6L129.9 11.9L131.5 16.3L133.7 18.7L136.9 18.5L141.1 16.6L145.5 14.9L149.0 15.1L151.0 18.0L151.7 22.7L152.1 27.3L153.6 30.2L156.8 30.8L161.3 30.1L166.0 29.5L169.3 30.7L170.5 34.0L169.9 38.7L169.2 43.2L169.8 46.4L172.7 47.9L177.3 48.3L182.0 49.0L184.9 51.0L185.1 54.5L183.4 58.9L181.5 63.1L181.3 66.3L183.7 68.5L188.1 70.1L192.4 72.0L194.7 74.6L194.0 78.1L191.2 81.9L188.3 85.4L187.2 88.5L189.0 91.2L192.8 93.9L196.5 96.8L198.0 100.0L196.5 103.2L192.8 106.1L189.0 108.8L187.2 111.5L188.3 114.6L191.2 118.1L194.0 121.9L194.7 125.4L192.4 128.0L188.1 129.9L183.7 131.5L181.3 133.7L181.5 136.9L183.4 141.1L185.1 145.5L184.9 149.0L182.0 151.0L177.3 151.7L172.7 152.1L169.8 153.6L169.2 156.8L169.9 161.3L170.5 166.0L169.3 169.3L166.0 170.5L161.3 169.9L156.8 169.2L153.6 169.8L152.1 172.7L151.7 177.3L151.0 182.0L149.0 184.9L145.5 185.1L141.1 183.4L136.9 181.5L133.7 181.3L131.5 183.7L129.9 188.1L128.0 192.4L125.4 194.7L121.9 194.0L118.1 191.2L114.6 188.3L111.5 187.2L108.8 189.0L106.1 192.8L103.2 196.5L100.0 198.0L96.8 196.5L93.9 192.8L91.2 189.0L88.5 187.2L85.4 188.3L81.9 191.2L78.1 194.0L74.6 194.7L72.0 192.4L70.1 188.1L68.5 183.7L66.3 181.3L63.1 181.5L58.9 183.4L54.5 185.1L51.0 184.9L49.0 182.0L48.3 177.3L47.9 172.7L46.4 169.8L43.2 169.2L38.7 169.9L34.0 170.5L30.7 169.3L29.5 166.0L30.1 161.3L30.8 156.8L30.2 153.6L27.3 152.1L22.7 151.7L18.0 151.0L15.1 149.0L14.9 145.5L16.6 141.1L18.5 136.9L18.7 133.7L16.3 131.5L11.9 129.9L7.6 128.0L5.3 125.4L6.0 121.9L8.8 118.1L11.7 114.6L12.8 111.5L11.0 108.8L7.2 106.1L3.5 103.2L2.0 100.0L3.5 96.8L7.2 93.9L11.0 91.2L12.8 88.5L11.7 85.4L8.8 81.9L6.0 78.1L5.3 74.6L7.6 72.0L11.9 70.1L16.3 68.5L18.7 66.3L18.5 63.1L16.6 58.9L14.9 54.5L15.1 51.0L18.0 49.0L22.7 48.3L27.3 47.9L30.2 46.4L30.8 43.2L30.1 38.7L29.5 34.0L30.7 30.7L34.0 29.5L38.7 30.1L43.2 30.8L46.4 30.2L47.9 27.3L48.3 22.7L49.0 18.0L51.0 15.1L54.5 14.9L58.9 16.6L63.1 18.5L66.3 18.7L68.5 16.3L70.1 11.9L72.0 7.6L74.6 5.3L78.1 6.0L81.9 8.8L85.4 11.7L88.5 12.8L91.2 11.0L93.9 7.2L96.8 3.5Z" fill="#f4efe9"/><circle cx="100" cy="100" r="74" fill="#e4dcd4"/><rect x="96" y="16" width="8" height="38" rx="4" fill="#c3261d"/></svg></div><b>Y</b></div></div>
+<p class="mhint" id="mhint" aria-live="polite"></p></div>
+<div><h3>Try the menu</h3><p style="margin-top:10px">This is the plotter's real menu, rebuilt for the browser from the C code. The same two knobs and one button run every screen.</p>
+<ul class="did" style="margin-top:16px"><li><b>Turn a knob:</b> drag it, or click the panel and use the arrow keys. Up and down turn Y. Left and right turn X.</li><li><b>Press Enter</b> to select, on the panel or on your keyboard.</li><li><b>Hold Enter</b> for one second to go back.</li></ul>
+<p class="cap" style="margin-top:16px">This is only the menu. When you start a drawing, the demo counts down for a few seconds and skips the steps that need the machine. On the machine, the Enter button is labeled Reset.</p></div></div>
 <div class="two" style="margin-top:48px">
 <div><h3>Why the screen never slows the pen</h3><p style="margin-top:10px">Redrawing the 16×2 display takes 136 I2C bytes, or about 12 ms at 100 kHz. Waiting on that would stall the main loop at every update. The firmware loads the whole screen into a buffer instead, and interrupts send it one byte at a time while the loop keeps running.</p>
-</div><div><h3>Who did what</h3><p style="margin-top:10px">Truman wrote the knob-reading code. Matthew wrote the motion, homing and travel-limit code. I helped assemble the frame.</p></div></div>
+</div><div><h3>Who did what</h3><p style="margin-top:10px">Truman wrote the knob-reading code. Matthew wrote the motion, homing and travel-limit code. Matthew also designed and built the enclosure, a cotton-resin composite over a wood frame that I helped put together. He spray painted and finished it to give the gantry the look and feel of a real Etch A Sketch.</p></div></div>
 </div></section>
 
 <section class="band tint" id="solar"><div class="in">
@@ -85,6 +105,7 @@ figcaption{margin-top:8px}figure img,video{display:block;width:100%;height:auto;
 <div class="two"><figure class="cad"><img src="lift-holder.png" alt="CAD render of an angled socket with screw tabs" style="max-height:560px"><figcaption>Lift holder, 140 × 138 × 196 mm. An angled socket with screw tabs.</figcaption></figure>
 <div><ul class="did"><li>Designed and 3D printed mounts for the piston, the motors and the lift.</li><li>Worked in sprints against a Gantt chart.</li><li>Produced 5 technical reports in IEEE format.</li></ul>
 <figure style="margin-top:28px"><img src="robot.jpg" alt="Wood-framed robot with drawer slides, seen from behind on a workbench" style="height:400px;object-fit:cover"><figcaption>The team's first prototype from behind, February 2024.</figcaption></figure></div></div>
+<!-- I accidentally left sketch lines and a reference plane visible in my original SOLIDWORKS picture of this part, so Claude (AI) redrew the picture without them. The part's shape was not changed. -->
 <div class="two" style="margin-top:40px"><figure class="cad"><img src="piston-mount.png" alt="CAD of an open box with slots and holes for a pneumatic piston" style="height:340px"><figcaption>Pneumatic piston mount.</figcaption></figure>
 <figure class="cad"><img src="solenoid-mount.png" alt="CAD of a split clamp on a flat base" style="height:340px"><figcaption>Solenoid mount, with a split clamp.</figcaption></figure></div>
 </div></section>
@@ -101,4 +122,67 @@ figcaption{margin-top:8px}figure img,video{display:block;width:100%;height:auto;
 <div class="links"><a href="https://www.linkedin.com/in/xander-hardin-101908250">LinkedIn</a><a href="mailto:xhardin3@gatech.edu">xhardin3@gatech.edu</a></div></div></footer>
 <script>{const m=["Shapes","Maze game","Tic-tac-toe","Color by #","Limit box","Calibrate"],l=document.getElementById("lcd");let i=0;
 document.getElementById("knob").addEventListener("click",()=>{i=(i+1)%m.length;l.textContent="> "+m[i]+"\n  "+m[(i+1)%m.length]})}</script>
+<script>
+/* Browser version of the Perm-A-Sketch menu (menu, sizing and game setup screens). Written with AI help from my shape.c. */
+{const $=i=>document.getElementById(i),STEP=8,CPT=128,IN=.05,MIN=.5,MAX=8;
+const TOP=["Shapes","Maze game","Tic-tac-toe","Color by #","Limit box","Calibrate"],PICS=["House","Xmas tree"],
+SHAPES=[["Figure 8",1,"Height"],["Circle",1,"Diameter"],["Square",1,"Side"],["Rectangle",2],["Oval",2],["Triangle",2],["Star",1,"Size"]],
+OPTS=[1,2,4,6],DIFF=[["Easy",5],["Medium",8],["Hard",12],["Expert",16]],
+KEY=[[["1 Red  2 Yellow","3 Brown 4 Blue"],["5 Orange 6 Green","Enter: menu"]],[["1 Green 2 Yellow","3 Brown 4 Red"],["5 Blue 6 Purple","Ornaments: any"],["Merry Christmas!","Enter: menu"]]];
+let ui="menu",list="top",sel=0,acc=0,id=0,ed={},mem={},job=null,t0=0,pic=0;
+const mz={n:0,pick:0,used:0,diff:1},tt={n:0,pick:6,used:0},ang={x:0,y:0},now=()=>performance.now();
+const items=()=>list==="top"?TOP:list==="shapes"?SHAPES.map(s=>s[0]):PICS;
+const toMenu=()=>{ui="menu";job=null},open=l=>{list=l;sel=0;acc=0};
+const run=(a,b,then,s=3)=>{job={a,b,then,end:now()+s*1000};ui="job"};
+const dmax=()=>mz.n>4?1:3;
+function maze(){acc=0;if(!mz.n)ui="mzn";else if(mz.used>=mz.n)ui="mzfull";else{mz.diff=Math.min(mz.diff,dmax());ui="mzd"}}
+function ttt(){acc=0;if(!tt.n)ui="ttn";else if(tt.used>=tt.n)ui="ttfull";else{tt.used++;run("Game "+tt.used+" of "+tt.n,s=>"Board "+s+"s",toMenu)}}
+function pick(){
+  if(list==="shapes"){id=sel;ed=mem[id]||{s:4,w:4,h:2.5};ui="size";return}
+  if(list==="color"){pic=sel;run("Color by number",s=>s+"s left",()=>{ui="key";t0=now()});return}
+  [()=>open("shapes"),maze,ttt,()=>open("color"),()=>run("Limit box",s=>"Tracing "+s+"s",toMenu),
+   ()=>run(null,s=>s>1?"Finding X,Y":"FOUND X FOUND Y",toMenu,4)][sel]()}
+function tap(){({menu:pick,size(){mem[id]=ed;run(SHAPES[id][0],s=>"Drawing "+s+"s",toMenu)},
+  mzn(){mz.n=OPTS[mz.pick];mz.used=0;maze()},mzd(){mz.used++;run("Drawing maze",s=>s+"s left",toMenu)},mzfull(){mz.n=0;acc=0;ui="mzn"},
+  ttn(){tt.n=tt.pick;tt.used=0;ttt()},ttfull(){tt.n=0;acc=0;ui="ttn"},key:toMenu,job(){}})[ui]()}
+function hold(){if(ui==="menu"){if(list!=="top"){sel=list==="shapes"?0:3;list="top";acc=0}}else toMenu()}
+function turn(k,c){ang[k]+=c;const e=document.querySelector('.mknob[data-k="'+k+'"]');e.style.setProperty("--a",ang[k]*360/CPT+"deg");e.setAttribute("aria-valuenow",((ang[k]%CPT)+CPT)%CPT);
+  if(ui==="size"){const f=v=>Math.max(MIN,Math.min(MAX,v+c*IN));ed=SHAPES[id][1]===1?{...ed,s:f(ed.s)}:k==="x"?{...ed,w:f(ed.w)}:{...ed,h:f(ed.h)}}
+  else if(k==="y"){acc+=c;while(Math.abs(acc)>=STEP){const d=Math.sign(acc),cl=(v,a,b)=>Math.max(a,Math.min(b,v+d));acc-=d*STEP;
+    if(ui==="menu"){const n=items().length;sel=(sel+d+n)%n}else if(ui==="mzn")mz.pick=cl(mz.pick,0,3);else if(ui==="mzd")mz.diff=cl(mz.diff,0,dmax());else if(ui==="ttn")tt.pick=cl(tt.pick,4,9)}}
+  draw()}
+function lines(){const t=now(),bl=Math.floor(t/500)%2===0,u=bl?"\u2191":" ",d=bl?"\u2193":" ",pg=Math.floor(t/2000)%2;
+  if(ui==="job"){const s=Math.max(1,Math.ceil((job.end-t)/1000));return[job.a||"Calibrating"+"...".slice(0,Math.floor(t/400)%4),job.b(s)]}
+  if(ui==="menu"){const L=items();return[u+">"+L[sel],d+" "+L[(sel+1)%L.length]]}
+  if(ui==="size"){const s=SHAPES[id];return[s[1]===1?s[2]+" "+ed.s.toFixed(2)+"in":"W "+ed.w.toFixed(2)+" H "+ed.h.toFixed(2)+"in","Enter: continue"]}
+  if(ui==="mzn")return["Mazes/sheet: "+OPTS[mz.pick],"Turn Y, Enter=OK"];
+  if(ui==="mzd"){const[n,q]=DIFF[mz.diff];return["Maze "+(mz.used+1)+"/"+mz.n+": turn Y",u+n+" "+q+"x"+q+" "+d]}
+  if(ui==="ttn")return["Games/sheet: "+tt.pick,"Turn Y, Enter=OK"];
+  if(ui==="key"){const K=KEY[pic];return K[Math.floor((t-t0)/3000)%K.length]}
+  return pg?["Load new paper,","then press Enter"]:["Sheet is full!","Hold Enter: menu"]}
+const hint=()=>ui==="menu"?(list==="top"?"Turn Y to scroll. Press Enter to select.":"Turn Y to scroll. Press Enter to select, or hold it to go back."):
+  ui==="size"?(SHAPES[id][1]===1?"Turn either knob to change the size, then press Enter.":"X sets the width and Y sets the height. Then press Enter."):
+  ui==="job"?"The real machine moves now. Hold Enter to stop.":ui==="key"?"These are the colors for each number. Press Enter to go back.":
+  ui==="mzfull"||ui==="ttfull"?"Every spot on the paper is used. Press Enter to start a new sheet.":"Turn Y to choose, then press Enter. Hold it to go back.";
+let last="",lh="";
+function draw(){if(ui==="job"&&now()>=job.end){const f=job.then;job=null;f()}
+  const L=lines().map(s=>s.padEnd(16).slice(0,16)),k=L.join("|"),h=hint();
+  if(k!==last){last=k;[...$("mlcd").children].forEach((e,i)=>e.textContent=L[i]);$("mlcd").setAttribute("aria-label","Screen: "+L.map(s=>s.trim()).join(", "))}
+  if(h!==lh)$("mhint").textContent=lh=h}
+let down=0,timer;const press=()=>{if(down)return;down=1;$("mbtn").classList.add("down");timer=setTimeout(()=>{down=2;hold();draw()},1000)},
+release=go=>{if(!down)return;clearTimeout(timer);const s=down;down=0;$("mbtn").classList.remove("down");if(s===1&&go){tap();draw()}};
+const b=$("mbtn"),p=$("mp");
+b.addEventListener("pointerdown",e=>{if(e.button)return;b.setPointerCapture(e.pointerId);press()});b.addEventListener("pointerup",()=>release(1));b.addEventListener("pointercancel",()=>release(0));b.addEventListener("contextmenu",e=>e.preventDefault());
+b.addEventListener("click",e=>{if(e.detail===0&&!down&&!kb){tap();draw()}});
+let kb=0;p.tabIndex=-1;
+p.addEventListener("keydown",e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;const c={ArrowDown:["y",8],ArrowUp:["y",-8],ArrowRight:["x",8],ArrowLeft:["x",-8]}[e.key];
+  if(c){e.preventDefault();turn(c[0],c[0]==="y"&&ui==="size"?-c[1]:c[1])}else if(e.key==="Enter"||e.key===" "){e.preventDefault();if(!e.repeat){kb=1;press()}}});
+p.addEventListener("keyup",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();release(1);setTimeout(()=>kb=0)}});
+p.addEventListener("focusout",e=>{if(!p.contains(e.relatedTarget)&&down&&kb){release(0);kb=0}});
+document.querySelectorAll(".mknob").forEach(el=>{let a=null,f=0;const at=e=>{const r=el.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI};
+  el.addEventListener("pointerdown",e=>{el.setPointerCapture(e.pointerId);a=at(e)});
+  el.addEventListener("pointermove",e=>{if(a===null)return;const n=at(e);let d=n-a;if(d>180)d-=360;if(d<-180)d+=360;a=n;f+=d*CPT/360;const c=Math.trunc(f);if(c){f-=c;turn(el.dataset.k,c)}});
+  ["pointerup","pointercancel"].forEach(t=>el.addEventListener(t,()=>a=null))});
+draw();setInterval(draw,100)}
+</script>
 </body></html>
